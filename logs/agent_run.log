@@ -1,0 +1,86 @@
+2026-03-10 23:15:01 | INFO     | test | Test log
+2026-03-10 23:15:29 | INFO     | exploratory | Starting Exploratory Bug Hunt
+2026-03-10 23:15:29 | INFO     | exploratory | Target URL: https://sauce-demo.myshopify.com/
+2026-03-10 23:15:37 | INFO     | exploratory | --- Exploration Step 1/50 ---
+2026-03-10 23:15:37 | ERROR    | exploratory | Failed to get accessibility tree: 'Page' object has no attribute 'accessibility'
+2026-03-10 23:15:37 | INFO     | exploratory | Generating Bug Report...
+2026-03-10 23:15:37 | INFO     | exploratory | Saved Bug Report and Screenshot to ./bug_reports/
+2026-03-10 23:15:37 | INFO     | exploratory | Exploration session finished. Generating report...
+2026-03-10 23:15:37 | INFO     | exploratory | Saved Exploration Report to logs\exploration_report_20260310_231537.md
+2026-03-10 23:20:28 | INFO     | exploratory | Starting Exploratory Bug Hunt
+2026-03-10 23:20:28 | INFO     | exploratory | Target URL: https://sauce-demo.myshopify.com/
+2026-03-10 23:20:35 | INFO     | exploratory | --- Exploration Step 1/50 ---
+2026-03-10 23:20:39 | INFO     | exploratory | Planner Reasoning: As part of the exploratory testing, I will start by testing the search functionality. I will type a common search term into the search box to see how the application responds.
+2026-03-10 23:20:39 | INFO     | exploratory | Chosen Action: type on ID 11
+2026-03-10 23:20:39 | INFO     | exploratory | --- Exploration Step 2/50 ---
+2026-03-10 23:20:43 | INFO     | exploratory | Planner Reasoning: I previously typed 'jacket' into the search box. Now, to complete the search action and see the results, I need to click the 'SUBMIT' button. This is a logical progression in exploring the search functionality.
+2026-03-10 23:20:43 | INFO     | exploratory | Chosen Action: click on ID 8
+2026-03-10 23:20:43 | INFO     | exploratory | --- Exploration Step 3/50 ---
+2026-03-10 23:20:46 | INFO     | exploratory | Planner Reasoning: I have successfully searched for 'jacket' and the results are displayed. To continue exploring the application and delve deeper into product details, I will click on one of the product links. Clicking 'Grey jacket' will take me to its specific product page, allowing me to explore further functionality related to products.
+2026-03-10 23:20:46 | INFO     | exploratory | Chosen Action: click on ID 103
+2026-03-10 23:20:46 | INFO     | exploratory | --- Exploration Step 4/50 ---
+2026-03-10 23:20:51 | INFO     | exploratory | Planner Reasoning: I have already clicked on the 'Grey jacket' product link to explore its details. To continue exploring different product pages and their functionalities, I will now click on another product, 'Noir jacket'. This helps ensure I cover various product displays and potential unique features.
+2026-03-10 23:20:51 | INFO     | exploratory | Chosen Action: click on ID 112
+2026-03-10 23:20:51 | INFO     | exploratory | --- Exploration Step 5/50 ---
+2026-03-10 23:20:54 | INFO     | exploratory | Planner Reasoning: I have already clicked on 'Grey jacket' and 'Noir jacket' to explore their product pages. To continue exploring different product details and functionalities, I will now click on the 'Striped top' link, which is the last remaining product link from the current search results. This ensures I cover all displayed product options before moving on to other parts of the application.
+2026-03-10 23:20:54 | INFO     | exploratory | Chosen Action: click on ID 121
+2026-03-10 23:20:54 | INFO     | exploratory | --- Exploration Step 6/50 ---
+2026-03-10 23:20:59 | INFO     | exploratory | Planner Reasoning: I have already explored all the product links from the previous search results. To continue exploring the application and avoid repeating actions, I need to navigate to a different section. Clicking 'Log In' will take me to a new page, likely a login form, which is a critical part of most applications and offers new elements and functionalities to test.
+2026-03-10 23:20:59 | INFO     | exploratory | Chosen Action: click on ID 26
+2026-03-10 23:20:59 | INFO     | exploratory | --- Exploration Step 7/50 ---
+2026-03-11 21:31:49 | INFO     | exploratory | Starting Exploratory Bug Hunt
+2026-03-11 21:31:49 | INFO     | exploratory | Target URL: https://example.com
+2026-03-11 21:31:56 | INFO     | exploratory | --- Exploration Step 1/50 ---
+2026-03-11 21:31:58 | INFO     | exploratory | Planner Reasoning: The goal is to explore the application fully. The current UI only presents one actionable element, a 'Learn more' link. Clicking this link is the logical next step to progress exploration and discover new parts of the application.
+2026-03-11 21:31:58 | INFO     | exploratory | Chosen Action: click on ID 0
+2026-03-11 21:32:01 | INFO     | exploratory | --- Exploration Step 2/50 ---
+2026-03-11 21:32:05 | INFO     | exploratory | Planner Reasoning: The goal is to explore the application fully. The current screen presents numerous links. To systematically explore, I will click on a primary navigation link, 'Domains', which is a new action and will likely lead to a new section of the application.
+2026-03-11 21:32:05 | INFO     | exploratory | Chosen Action: click on ID 1
+2026-03-11 21:32:07 | INFO     | exploratory | --- Exploration Step 3/50 ---
+2026-03-11 21:32:12 | INFO     | exploratory | Planner Reasoning: The goal is to explore the application fully. I have already clicked 'Domains'. To continue systematic exploration, clicking another primary navigation link, 'Protocols', is the logical next step to discover new sections of the application.
+2026-03-11 21:32:12 | INFO     | exploratory | Chosen Action: click on ID 2
+2026-03-11 21:32:14 | INFO     | exploratory | --- Exploration Step 4/50 ---
+2026-03-11 21:32:15 | WARNING  | exploratory | ! POTENTIAL BUG DETECTED IN UI !
+2026-03-11 21:32:15 | INFO     | exploratory | Generating Bug Report...
+2026-03-11 21:32:15 | INFO     | exploratory | Saved Bug Report and Screenshot to ./bug_reports/
+2026-03-11 21:37:05 | INFO     | exploratory | Starting Exploratory Bug Hunt
+2026-03-11 21:37:05 | INFO     | exploratory | Target URL: https://sauce-demo.myshopify.com/
+2026-03-11 21:37:12 | INFO     | exploratory | --- Exploration Step 1/50 ---
+2026-03-11 21:37:16 | INFO     | exploratory | Planner Reasoning: As the first action in an exploratory test, I will interact with the search functionality. Typing a common product name like 'jacket' into the search bar and then clicking the search link is a standard user flow and a good way to begin exploring the site's content and search results.
+2026-03-11 21:37:16 | INFO     | exploratory | Chosen Action: type on ID 1
+2026-03-11 21:37:18 | INFO     | exploratory | --- Exploration Step 2/50 ---
+2026-03-11 21:37:21 | INFO     | exploratory | Planner Reasoning: I previously typed 'jacket' into the search bar. The next logical step in an exploratory test is to submit the search query to see the results. Clicking the 'Search' link (ID 2) will trigger the search.
+2026-03-11 21:37:21 | INFO     | exploratory | Chosen Action: click on ID 2
+2026-03-11 21:37:22 | INFO     | exploratory | --- Exploration Step 3/50 ---
+2026-03-11 21:37:26 | INFO     | exploratory | Planner Reasoning: I have already performed a search. To continue exploring the application fully, I should now navigate to a primary section of the site. Clicking 'Catalog' is a logical next step as it will likely display product categories or a list of all products, which is a core part of an e-commerce application and will reveal new UI elements.
+2026-03-11 21:37:26 | INFO     | exploratory | Chosen Action: click on ID 10
+2026-03-11 21:37:27 | INFO     | exploratory | --- Exploration Step 4/50 ---
+2026-03-11 21:37:30 | INFO     | exploratory | Planner Reasoning: I have already navigated to the catalog page. To continue exploring the application fully, the next logical step is to view a specific product's details. Clicking on a product link will take me to a new page with new elements to interact with, furthering the exploratory goal. I will choose the first available product, 'Black heels', to proceed.
+2026-03-11 21:37:30 | INFO     | exploratory | Chosen Action: click on ID 22
+2026-03-11 21:37:33 | INFO     | exploratory | --- Exploration Step 5/50 ---
+2026-03-11 21:37:36 | INFO     | exploratory | Planner Reasoning: I have already clicked on one product ('Black heels'). To continue exploring the application and look for edge cases, I will now click on a 'SOLD OUT' product. This might lead to a different product detail page or display a specific message, which is valuable for exploratory testing.
+2026-03-11 21:37:36 | INFO     | exploratory | Chosen Action: click on ID 24
+2026-03-11 21:37:39 | INFO     | exploratory | --- Exploration Step 6/50 ---
+2026-03-11 21:37:43 | INFO     | exploratory | Planner Reasoning: I have already clicked on a regular product and a 'SOLD OUT' product. To continue exploring the application fully and ensure all product types are tested, I will now click on another regular product, 'Bronze sandals'. This will take me to a new product detail page, allowing me to explore different product information or interaction options.
+2026-03-11 21:37:43 | INFO     | exploratory | Chosen Action: click on ID 23
+2026-03-11 21:37:46 | INFO     | exploratory | --- Exploration Step 7/50 ---
+2026-03-11 22:17:20 | INFO     | exploratory | Starting Exploratory Bug Hunt
+2026-03-11 22:17:20 | INFO     | exploratory | Target URL: https://sauce-demo.myshopify.com/
+2026-03-11 22:17:27 | INFO     | exploratory | --- Exploration Step 1/50 ---
+2026-03-11 22:17:59 | INFO     | exploratory | Planner Reasoning: Exploring the application by clicking on unique buttons or links can reveal hidden functionality or edge cases.
+2026-03-11 22:17:59 | INFO     | exploratory | Chosen Action: click on ID 0
+2026-03-11 22:18:29 | INFO     | exploratory | --- Exploration Step 2/50 ---
+2026-03-11 22:18:54 | INFO     | exploratory | Planner Reasoning: Clicking on a unique button or link can reveal hidden functionality or edge cases. The 'Search' link (element_id 2) seems like a good candidate to explore further.
+2026-03-11 22:18:54 | INFO     | exploratory | Chosen Action: click on ID 2
+2026-03-11 22:18:57 | INFO     | exploratory | --- Exploration Step 3/50 ---
+2026-03-11 22:19:35 | INFO     | exploratory | Planner Reasoning: Clicking on the 'Search' link (element_id 21) could reveal a search functionality or a hidden menu that might contain additional features or information.
+2026-03-11 22:19:35 | INFO     | exploratory | Chosen Action: click on ID 21
+2026-03-11 22:19:37 | INFO     | exploratory | --- Exploration Step 4/50 ---
+2026-03-11 22:20:26 | INFO     | exploratory | Planner Reasoning: Clicking on the 'Search' link (element_id 21) could reveal a search functionality or a hidden menu that might contain additional features or information.
+2026-03-11 22:20:26 | INFO     | exploratory | Chosen Action: click on ID 21
+2026-03-11 22:20:29 | INFO     | exploratory | --- Exploration Step 5/50 ---
+2026-03-11 22:21:18 | INFO     | exploratory | Planner Reasoning: The 'Search' link (element_id 21) has been clicked multiple times, so it's time to explore other elements. The 'Log In' link (element_id 4) could reveal a login form with potential edge cases, such as submitting invalid credentials.
+2026-03-11 22:21:18 | INFO     | exploratory | Chosen Action: click on ID 4
+2026-03-11 22:21:20 | INFO     | exploratory | --- Exploration Step 6/50 ---
+2026-03-11 22:22:14 | INFO     | exploratory | Planner Reasoning: The 'Log In' link (element_id 4) was clicked previously, so it's time to explore other elements. The 'Search' textbox (element_id 1) could reveal a search functionality or a hidden menu that might contain additional features or information.
+2026-03-11 22:22:14 | INFO     | exploratory | Chosen Action: click on ID 1

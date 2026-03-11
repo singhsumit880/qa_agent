@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dummy QA App</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .hidden { display: none; }
+        .error { color: red; font-weight: bold; border: 1px solid red; padding: 10px; margin-top: 10px;}
+    </style>
+</head>
+<body>
+    <h1>Welcome to QA Agent Target</h1>
+    
+    <div id="login-form">
+        <h2>Login Area</h2>
+        <label for="username">Username:</label>
+        <input type="text" id="username" placeholder="Enter user"><br><br>
+        
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter pass"><br><br>
+        
+        <button id="login-btn" onclick="attemptLogin()">Login</button>
+    </div>
+
+    <div id="dashboard" class="hidden">
+        <h2>Dashboard - Success!</h2>
+        <p>You have successfully logged in.</p>
+        
+        <button onclick="triggerBug()">Do Not Click This Button</button>
+    </div>
+
+    <div id="bug-display" class="hidden error" role="alert">
+        SYSTEM CRASH DETECTED: UNHANDLED EXCEPTION 0x00001
+    </div>
+
+    <script>
+        function attemptLogin() {
+            const user = document.getElementById("username").value;
+            const pass = document.getElementById("password").value;
+            
+            if (user === "admin" && pass === "admin") {
+                document.getElementById("login-form").classList.add("hidden");
+                document.getElementById("dashboard").classList.remove("hidden");
+            } else {
+                alert("Invalid credentials. Try admin/admin.");
+            }
+        }
+        
+        function triggerBug() {
+            document.getElementById("bug-display").classList.remove("hidden");
+            document.title = "Application Error";
+        }
+    </script>
+</body>
+</html>
